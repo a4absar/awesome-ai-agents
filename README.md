@@ -2196,6 +2196,25 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
+## [NotFair](https://github.com/nowork-studio/NotFair)
+Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads
+
+<details>
+
+### Category
+Marketing, SEO, Paid Ads, Agent skills
+
+### Description
+- Open-source set of Claude Code agent skills for marketing teams, connecting to live data through the Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
+- [SEO skills](https://github.com/nowork-studio/NotFair/tree/main/seo): site analysis, keyword research, meta tags, schema markup, GEO optimization, and content writing.
+- [Google Ads skills](https://github.com/nowork-studio/NotFair/tree/main/google-ads): audits, wasted-spend detection, search-term cleanup, keyword and bid management.
+- [Meta Ads skills](https://github.com/nowork-studio/NotFair/tree/main/meta-ads): Meta (Facebook + Instagram) Ads — ROAS tracking, creative fatigue, and audience overlap analysis.
+
+### Links
+- [GitHub](https://github.com/nowork-studio/NotFair)
+
+</details>
+
 ## [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 Multi-agent general purpose platform
 <details>
